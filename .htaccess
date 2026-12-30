@@ -1,0 +1,14 @@
+# Campus Task Board — Apache configuration
+# Allow student submission uploads up to 5 MB (with headroom for form fields).
+<IfModule php_module>
+    php_value upload_max_filesize 6M
+    php_value post_max_size 12M
+</IfModule>
+<IfModule mod_php.c>
+    php_value upload_max_filesize 6M
+    php_value post_max_size 12M
+</IfModule>
+<IfModule mod_php7.c>
+    php_value upload_max_filesize 6M
+    php_value post_max_size 12M
+</IfModule>
